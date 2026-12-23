@@ -141,13 +141,13 @@ Working on the experience showed me that a good app is made of small details: a 
 
 ## Team
 
-| Name | Role | GitHub |
+| Name | GitHub |
 |---|---|---|
-| Gustavo do Nascimento Ferreira | [@gustavonascimentof](https://github.com/gustavonascimentof) |
-| **ADD NAME** | **ADD LINK** |
-| **ADD NAME** | **ADD LINK** |
-| **ADD NAME** | **ADD LINK** |
-| **ADD NAME** | **ADD LINK** |
+| Gustavo do Nascimento Ferreira | (https://github.com/gustavonascimentof) |
+| Lucas Diniz Vargas | (https://github.com/luukz05) |
+| João Andreas Tosto de Azevedo | (https://github.com/AndreasJx) |
+| Nicolas Xavier Zanata |
+| Rafael Martho Zanetti |
 
 ---
 

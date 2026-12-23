@@ -142,12 +142,12 @@ Working on the experience showed me that a good app is made of small details: a 
 ## Team
 
 | Name | GitHub |
-|---|---|---|
-| Gustavo do Nascimento Ferreira | (https://github.com/gustavonascimentof) |
-| Lucas Diniz Vargas | (https://github.com/luukz05) |
-| João Andreas Tosto de Azevedo | (https://github.com/AndreasJx) |
-| Nicolas Xavier Zanata |
-| Rafael Martho Zanetti |
+
+| Gustavo do Nascimento Ferreira | (https://github.com/gustavonascimentof) |  
+| Lucas Diniz Vargas | (https://github.com/luukz05) |  
+| João Andreas Tosto de Azevedo | (https://github.com/AndreasJx) |  
+| Nicolas Xavier Zanata |  
+| Rafael Martho Zanetti |  
 
 ---
 
